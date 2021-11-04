@@ -1,7 +1,7 @@
-# Level Design
+## Level Design
 Denice Carrera
 
-# WADs
+## WADs
 These are the externally created WADs I used texture files from:
 
-## List
+### List

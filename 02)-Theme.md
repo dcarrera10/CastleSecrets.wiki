@@ -15,7 +15,7 @@ The first step to creating this map is to figure out the theme. With the theme I
 * * There's this grand ballroom that holds gatherings to the public. In the residential portion there's an abundance of bedrooms for those living there and guests with bathrooms attached. There's a study to learn and an office for the head of the house to work in. Maybe there could be a garden area that looks onto the outside world. A kitchen is required for the workers to cook in and a basement for storage or other purposes.
 
 * What is its architectural style? 
-Since it's medieval, I'm thinking walls and floors made of stone or marble. The study and kitchen could be wood. There's archways, windows, columns, carpet. A lot of trim and support beams for the walls and high ceilings. I'm mainly thinking of a warmer toned color palette with some white, black, brown, green, orange, beige. I'm not too sure whether I want to make the place look run down or not which would darken the color scheme and add cracks in the wall but I'll figure that out.
+* * Since it's medieval, I'm thinking walls and floors made of stone or marble. The study and kitchen could be wood. There's archways, windows, columns, carpet. A lot of trim and support beams for the walls and high ceilings. I'm mainly thinking of a warmer toned color palette with some white, black, brown, green, orange, beige. I'm not too sure whether I want to make the place look run down or not which would darken the color scheme and add cracks in the wall but I'll figure that out.
 
 ## Custom WAD
 

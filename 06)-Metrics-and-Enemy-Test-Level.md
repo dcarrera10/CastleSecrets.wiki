@@ -1,5 +1,5 @@
 ## Player Character Metrics
-1. How many Quake units for your narrowest path you want to use?
+1. How many Quake units for your narrowest path you want to use?   (side note: make this an excel spreadsheet)
 2. How wide is the standard path?
 3. How wide are standard doorways?
 4. What is the height and width of standard cover?

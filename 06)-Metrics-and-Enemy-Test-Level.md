@@ -14,6 +14,8 @@
 11. How tall are ceilings in a confined hallway / small room?
 12. How long is a short hallway / small room?
 13. How long is a long hallway / big room?
+14. How tall is cover height?
+15. How far apart can cover be?
 
 ## Enemy Test Metrics
 1. What type of geometry and layouts are best for the enemy?

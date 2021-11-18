@@ -1,7 +1,9 @@
 ## Player Character Metrics
 1. How many Quake units for your narrowest path you want to use?   (side note: make this an excel spreadsheet)
 2. How wide is the standard path?
+* * How wide is the secret path?
 3. How wide are standard doorways?
+* * How wide are secret doorways?
 4. What is the height and width of standard cover?
 5. How tall is a standard jump up?
 6. How far is a standard jump forward (should feel natural and easy)

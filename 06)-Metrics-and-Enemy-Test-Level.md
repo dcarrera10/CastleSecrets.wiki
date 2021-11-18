@@ -5,7 +5,7 @@ To test out what the metrics I should go with for my final level, I decided to m
 
 ![Player Character Metrics](https://github.com/dcarrera10/QuakeSingleplayerMap/blob/main/images/playerMetrics.png)
 
-### In-game Screenshots
+### Screenshots
 
 ## Enemy Test Metrics
 1. What type of geometry and layouts are best for the enemy?

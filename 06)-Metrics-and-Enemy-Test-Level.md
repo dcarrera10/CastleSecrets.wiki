@@ -1,4 +1,7 @@
 ## Player Character Metrics
+
+![Player Character Metrics](https://github.com/dcarrera10/QuakeSingleplayerMap/blob/main/images/playerMetrics.png)
+
 1. How many Quake units for your narrowest path you want to use?   (side note: make this an excel spreadsheet)
 2. How wide is the standard path?
 * * How wide is the side path?

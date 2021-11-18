@@ -1,22 +1,11 @@
+## Overview
+To test out what the metrics I should go with for my final level, I decided to make a separate map with the intention of testing out different conditions with different metrics. The testing ended up being different situations such as different variations of stair step height or seeing how long a hallway should be. After a few round of testing out different scenarios I decided on what fit best for the flow of the level and the theme. 
+
 ## Player Character Metrics
 
 ![Player Character Metrics](https://github.com/dcarrera10/QuakeSingleplayerMap/blob/main/images/playerMetrics.png)
 
-1. How many Quake units for your narrowest path you want to use?   (side note: make this an excel spreadsheet)
-2. How wide is the standard path?
-3. How wide are standard doorways?
-4. What is the height and width of standard cover?
-5. How tall is a standard jump up?
-6. How far is a standard jump forward (should feel natural and easy)
-7. How far is a difficult jump forward (used sparingly or never)
-8. How tall is your stair step height? The player should be able to run up it and it should look correct.
-9. How steep of a walkable ramp do you want to use?
-10. How tall are ceilings in a basic hallway / room?
-11. How tall are ceilings in a confined hallway / small room?
-12. How long is a short hallway / small room?
-13. How long is a long hallway / big room?
-14. How tall is cover height?
-15. How far apart can cover be?
+### In-game Screenshots
 
 ## Enemy Test Metrics
 1. What type of geometry and layouts are best for the enemy?

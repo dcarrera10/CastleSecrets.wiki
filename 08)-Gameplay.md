@@ -9,3 +9,4 @@ Here is the study which is the first room the player finds and inside are the tw
 This is the cellar and there are two death knights seen guarding the door to the dungeon beneath. You're even able to see the two scrags that spawn in one after the other once the button is pushed as soon as you step on it when you come down the stairs.
 
 ## Video Walkthrough
+https://youtu.be/E3M-diktQ2k

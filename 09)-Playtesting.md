@@ -6,7 +6,7 @@ Playtesting is an essential part of creating a game and or level so for this sec
 ![Map Size](https://github.com/dcarrera10/CastleSecrets/blob/main/images/Screenshot%202021-12-14%20174326.png)
 ![Weapons and Ammo](https://github.com/dcarrera10/CastleSecrets/blob/main/images/Screenshot%202021-12-14%20175858.png)
 
-### Takeaways
+## Takeaways
 * Need more weapons and ammo
 * Reduce the number of enemies
 * Make enemy placements more meaningful

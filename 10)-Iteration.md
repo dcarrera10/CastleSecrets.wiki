@@ -2,6 +2,8 @@
 After looking at the feedback from my first playtest, I went back to the drawing board and changed a few things about my level. 
 ### Things I changed:
 * Added more ammo and health
+***
+
 Before:
 ![ammoBefore](https://github.com/dcarrera10/CastleSecrets/blob/main/images/ammoBefore.png)
 After:
@@ -19,7 +21,7 @@ Before:
 After:
 ![doorsAfter](https://github.com/dcarrera10/CastleSecrets/blob/main/images/doorsAfter.png)
 Something I've been meaning to change is the doorways since I wanted the castle to feel more organic rather than blocked out with square doorways. In the images, you can see that I changed the doorways from being right angles to arched.
-### Additional changed made:
+### Additional changes made:
 * Added messages to help navigation
 * * Some players were getting lost on where to go and what buttons did after being pushed
 * Made the pit room bigger and added cover

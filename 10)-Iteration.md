@@ -7,7 +7,7 @@ After looking at the feedback from my first playtest, I went back to the drawing
 * * After:
 ![ammoAfter](https://github.com/dcarrera10/CastleSecrets/blob/main/images/ammoAfter.png)
 In these images, it only shows one instance where I added more ammo and health. This is right after you kill the zombies in the pit but I focused on adding more ammo and health before any big fight or after any fight where you'd lose some.
-* **Removed enemies **
+* **Removed enemies**
 * * Before:
 ![enemiesBefore](https://github.com/dcarrera10/CastleSecrets/blob/main/images/enemiesBefore.png)
 * * After:
